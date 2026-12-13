@@ -2,8 +2,8 @@ import React from 'react';
 import { PlayerState, SectType } from '../types/game';
 import { sound } from '../utils/audio';
 import { ShieldCheck, Flame, Users, Award, Check, Sparkles } from 'lucide-react';
-import yunshanImage from '../assets/images/sect_yunshan_celestial_1790834443615.jpg';
-import youmingImage from '../assets/images/sect_youming_abyss_1790834454921.jpg';
+import yunshanImage from '../assets/images/sect_yunshan_celestial_1790834443615.webp';
+import youmingImage from '../assets/images/sect_youming_abyss_1790834454921.webp';
 
 interface Props {
   player: PlayerState;

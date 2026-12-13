@@ -3,7 +3,7 @@ import { PlayerState, HerbRole, AlchemyRecipe } from '../types/game';
 import { HERBS_DATA, ALCHEMY_RECIPES } from '../data/cultivation';
 import { sound } from '../utils/audio';
 import { Flame, Sparkles, BookOpen, Plus, Check, AlertTriangle, Pill } from 'lucide-react';
-import furnaceImage from '../assets/images/ancient_alchemy_furnace_1790834432948.jpg';
+import furnaceImage from '../assets/images/ancient_alchemy_furnace_1790834432948.webp';
 
 interface Props {
   player: PlayerState;

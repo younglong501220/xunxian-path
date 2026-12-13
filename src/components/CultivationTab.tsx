@@ -5,7 +5,7 @@ import { getArrayTier } from '../data/spiritArray';
 import { SpiritGatheringArrayPanel } from './SpiritGatheringArrayPanel';
 import { sound } from '../utils/audio';
 import { Sparkles, Zap, Flame, ShieldAlert, Heart, Calendar, Wind } from 'lucide-react';
-import heroCaveImage from '../assets/images/cultivation_hero_cave_1790834420793.jpg';
+import heroCaveImage from '../assets/images/cultivation_hero_cave_1790834420793.webp';
 
 interface Props {
   player: PlayerState;
