@@ -76,7 +76,7 @@ export default function App() {
       id: 'init-1',
       year: 1,
       month: 1,
-      text: '已步入仙道途程。壽元有盡，天道無情，願道友早證元嬰，得覓長生！',
+      text: '已步入仙道途程。壽元有盡，天道無情，願道友早證元嬰，得證長生！',
       type: 'gold',
     }
   ]);

@@ -34,7 +34,7 @@ export const TopStatusBar: React.FC<Props> = ({
       <div className="flex items-center gap-3 shrink-0">
         <span className="font-serif text-lg font-bold tracking-wider text-amber-300 flex items-center gap-1.5">
           <Sparkles className="w-4 h-4 text-amber-400 animate-pulse" />
-          覓長生 · 凡人逆仙傳
+          尋仙路 · 凡塵問道
         </span>
         <span className="text-xs px-2 py-0.5 rounded border border-amber-500/40 bg-amber-950/30 text-amber-300 font-medium">
           {currentRealm.name}
